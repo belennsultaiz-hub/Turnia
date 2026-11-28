@@ -94,11 +94,17 @@
   A definir: quién paga a Meta (si la cuenta es del centro, Meta cobra a la tarjeta de esa cuenta).
   Incluido sin costo: recordatorio por mail + botón WhatsApp del panel.
 
+
+## 28/11/2026 – Mail de seguimiento (sin enviar)
+- Texto listo en `marketing/mail_seguimiento.txt` (recordatorios + cotizador + PDF adjunto) para los 12 del 16/11.
+- No se pudo mandar: el conector de Gmail pide volver a iniciar sesión. Belén tiene que reconectarlo en claude.ai/customize/connectors
+  y abrir una sesión nueva. Antes de mandar: revisar en Gmail quién contestó y preguntarle si borradores o envío directo.
+
 ## Pendiente
 - Cobro de seña con Mercado Pago (cada centro conecta su cuenta).
 - Recordatorios automáticos por mail (y más adelante WhatsApp automático).
 - Armar el recordatorio automático por mail y la lista "Recordatorios de mañana" (el PDF ya lo ofrece como incluido).
-- Seguimiento de los 13 mails a los 3-4 días (mencionar el cotizador). Si piden cotizador: armarlo dentro de Turnia.
+- Mandar el mail de seguimiento (`marketing/mail_seguimiento.txt`) cuando Gmail esté reconectado. Si piden cotizador: armarlo dentro de Turnia.
 - Oasis: cargar sus precios cuando los manden.
 - Pedirle a Belén que renueve el token de Supabase en el entorno (la Management API da "Invalid access token").
 - Glow: si les gusta, crear su usuaria del panel, sacar `preview` y confirmar duraciones/horarios.
